@@ -1,0 +1,1 @@
+Didnt get a chance to finish a google sheets automation that would insert the data from queries directly to google sheets.

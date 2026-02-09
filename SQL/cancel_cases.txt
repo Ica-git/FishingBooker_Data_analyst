@@ -1,0 +1,36 @@
+cnacel_cases.sql has all the queries, they are all adjusted by the main query types.
+
+Main query_1 (badWeather):
+SELECT
+	*
+FROM cancel_booking_request cbr 
+	JOIN booking b 
+		ON cbr.booking_id = b.id 
+WHERE cbr.reason = 'badWeather'
+	AND cbr.initiator = 'captain'
+	AND cbr.responsible = 'god'
+	AND cbr.sub_reason IS NULL;
+
+
+Main query_2 (other):
+SELECT
+	*
+FROM cancel_booking_request cbr 
+	JOIN booking b 
+		ON cbr.booking_id = b.id 
+WHERE cbr.reason = 'other'
+	AND cbr.initiator = 'customer'
+	AND cbr.responsible = 'customer'
+	AND cbr.sub_reason IS NULL;
+
+
+Main query_3 (boatMalfunction):
+SELECT
+	*
+FROM cancel_booking_request cbr 
+	JOIN booking b 
+		ON cbr.booking_id = b.id 
+WHERE cbr.reason = 'boatMalfunction'
+	AND cbr.initiator = 'captain'
+	AND cbr.responsible = 'other'
+	AND cbr.sub_reason IS NULL;
